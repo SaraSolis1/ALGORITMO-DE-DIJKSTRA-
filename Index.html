@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Mapa Dijkstra</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>RECORRIDO DE DIJKSTRA</h1>
+
+    <div class="controls">
+      <input id="inputOrigen" placeholder="Nodo Origen" />
+      <input id="inputDestino" placeholder="Nodo Destino" />
+      <input id="inputCosto" placeholder="Costo" type="number" />
+      <button id="btnAgregar" class="btnAgregar">Agregar Arista</button>
+
+      <button id="btnDijkstra" class="btnDijkstra">
+        Generar Dijkstra completo
+      </button>
+
+      <input id="inputInicio" placeholder="Nodo Inicio (para Buscar)" />
+      <input id="inputFin" placeholder="Nodo Fin (para Buscar)" />
+      <button id="btnEncontrar" class="btnEncontrar">Encontrar Ruta</button>
+
+      <button id="btnLimpiar" class="btnLimpiar">Limpiar Todo</button>
+    </div>
+
+    <div id="map" style="height: 520px; margin-top: 10px"></div>
+
+    <div class="tables">
+      <div class="table-block">
+        <h2>Construccion Grafo</h2>
+        <table id="tablaAristas">
+          <tr>
+            <th>Origen</th>
+            <th>Destino</th>
+            <th>Costo</th>
+          </tr>
+        </table>
+      </div>
+
+      <div class="table-block">
+        <h2>Tabla de Recorrido (camino completo)</h2>
+        <table id="tablaRecorrido">
+          <tr>
+            <th>De</th>
+            <th>Hacia</th>
+            <th>Costo</th>
+          </tr>
+        </table>
+      </div>
+    </div>
+
+    <div id="results" class="results"></div>
+
+    <script src="script.js"></script>
+    <!-- Google Maps con Geometry library y tu API key -->
+    <script
+      async
+      defer
+      src="https://maps.googleapis.com/maps/api/js?key=AIzaSyDPVrIhpazjf8TNZwAqc-gJSx_k0k0GLkw&libraries=geometry&callback=initMap"
+    ></script>
+  </body>
+</html>
